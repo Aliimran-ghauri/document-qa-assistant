@@ -1,0 +1,5 @@
+pypdf>=6,<7
+streamlit>=1.44,<2
+faiss-cpu>=1.9,<2
+sentence-transformers>=3.3,<6
+numpy>=1.26,<3
